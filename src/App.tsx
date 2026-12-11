@@ -18,6 +18,7 @@ import Ej11 from './pages/Ej11'
 import Ej12 from './pages/Ej12'
 import { Link, Route, Routes, useLocation } from 'react-router'
 import DetectorInactividad from './pages/DetectorInactividad'
+import DetectorInternet from './pages/DetectorConexionInt'
 
 function App() {
   const currentPage = useLocation().pathname.split('/')[1]
@@ -42,7 +43,7 @@ function App() {
         <li><Link to="/frente">Frente Amplio</Link></li>
         <li><Link to="/vox">VOX</Link></li>
         <li><Link to="/inactividad">Inactividad</Link></li>
-
+        <li><Link to="/internet">Internet</Link></li>
       </ul>
     </nav>
 
@@ -70,6 +71,7 @@ function App() {
       <Route path="/ej11" element={<Ej11 />} />
       <Route path="/ej12" element={<Ej12 />} />
       <Route path="/inactividad" element={<DetectorInactividad />} />
+      <Route path="/internet" element={<DetectorInternet />} />
     </Routes>
     </>
   )
