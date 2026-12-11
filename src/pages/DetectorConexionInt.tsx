@@ -16,7 +16,7 @@ export default function DetectorInternet() {
       }
 
       try {
-        const respuesta = await fetch(
+         await fetch(
           'https://www.google.com/generate_204',
           {
             method: 'GET',
